@@ -1,0 +1,10 @@
+{
+  "name": "showstopper",
+  "description": "Orchestrator skill for Awwwards-level landing pages: story, direction, type and colour, scroll motion, checks and a shareable demo, routed to the best specialist skills.",
+  "version": "0.1.0",
+  "author": { "name": "Sai Sreenivas", "url": "https://github.com/Sreenivas1323" },
+  "homepage": "https://github.com/Sreenivas1323/showstopper",
+  "repository": "https://github.com/Sreenivas1323/showstopper",
+  "license": "MIT",
+  "keywords": ["landing-page", "awwwards", "gsap", "scrolltrigger", "lenis", "design", "motion", "skills"]
+}

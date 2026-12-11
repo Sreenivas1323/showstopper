@@ -1,0 +1,15 @@
+{
+  "name": "showstopper",
+  "description": "Showstopper: an orchestrator skill for Awwwards-level landing pages.",
+  "owner": {
+    "name": "Sai Sreenivas",
+    "url": "https://github.com/Sreenivas1323"
+  },
+  "plugins": [
+    {
+      "name": "showstopper",
+      "source": "./",
+      "description": "Orchestrator skill for Awwwards-level landing pages, routed to the best specialist design and motion skills."
+    }
+  ]
+}
